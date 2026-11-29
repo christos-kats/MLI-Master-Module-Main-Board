@@ -1,0 +1,6 @@
+Record=TopLevelDocument|FileName=Communication.SchDoc|SheetNumber=5
+Record=NoMainPathDocument|SourceDocument=Communication.SchDoc|FileName=GPIO_EEPROM.SchDoc|SheetNumber=4
+Record=NoMainPathDocument|SourceDocument=Communication.SchDoc|FileName=Main_Power.SchDoc|SheetNumber=1
+Record=NoMainPathDocument|SourceDocument=Communication.SchDoc|FileName=MCU.SchDoc|SheetNumber=3
+Record=NoMainPathDocument|SourceDocument=Communication.SchDoc|FileName=Power.SchDoc|SheetNumber=2
+Record=NoMainPathDocument|SourceDocument=Communication.SchDoc|FileName=Sensors.SchDoc|SheetNumber=6
